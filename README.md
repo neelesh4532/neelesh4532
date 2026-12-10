@@ -14,7 +14,7 @@ I enjoy building intelligent applications, automating complex workflows, and und
 -  Passionate about solving real-world problems through technology.
 
 ## Technical Skills
-
+|---|---|
 | Domain | Technologies |
 | Programming & Scripting | Python, JavaScript, TypeScript, Bash, PowerShell, SQL |
 | Frontend Development | React.js, HTML, CSS |
