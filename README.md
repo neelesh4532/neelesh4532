@@ -14,8 +14,9 @@ I enjoy building intelligent applications, automating complex workflows, and und
 -  Passionate about solving real-world problems through technology.
 
 ## Technical Skills
-|---|---|
+
 | Domain | Technologies |
+|---|---|
 | Programming & Scripting | Python, JavaScript, TypeScript, Bash, PowerShell, SQL |
 | Frontend Development | React.js, HTML, CSS |
 | Backend Development | Node.js, Express.js, REST APIs |
@@ -24,6 +25,7 @@ I enjoy building intelligent applications, automating complex workflows, and und
 | AI & Automation | Gemini API, Generative AI, FFmpeg, Redis, BullMQ |
 | Infrastructure | Windows Server, IIS, TLS, Network Ports, Firewall Configuration |
 | Developer Tools | Git, GitHub, GitHub Actions, VS Code |
+
 
 ## Experience
 
